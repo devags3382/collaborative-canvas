@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Real-Time Canvas</title>
+    <style>
+        body { margin: 0; display: flex; flex-direction: column; align-items: center; }
+        canvas { border: 2px solid #333; cursor: crosshair; background: white; }
+        .controls { padding: 10px; display: flex; gap: 10px; }
+    </style>
+</head>
+<body>
+    <div class="controls">
+        <input type="color" id="colorPicker" value="#000000">
+        <button id="undoBtn">Global Undo</button>
+    </div>
+    <canvas id="canvas" width="800" height="600"></canvas>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="canvas.js"></script>
+</body>
+</html>
